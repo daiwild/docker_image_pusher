@@ -1,4 +1,4 @@
-jenkins/jenkins:2.592-jdk21@sha256:304ab65d2e684adc4346ca5343d482647b483247789c2043a6e4350a55e1864a
+nacos/nacos-server:v1.4.7
 #支持私库
 #k8s.gcr.io/kube-state-metrics/kube-state-metrics:v2.0.0
 #xhofe/alist:latest
